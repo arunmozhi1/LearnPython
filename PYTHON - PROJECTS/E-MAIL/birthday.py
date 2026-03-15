@@ -1,8 +1,12 @@
+import os
 import smtplib
 import datetime as dt   
 import random
 import pandas as pd
 
+
+EMAIL = os.environ.get("MY_EMAIL")
+PASSWORD = os.environ.get("MY_PASSWORD")
 
 BASE_PATH = "PYTHON - PROJECTS/E-MAIL/" 
 BIRTHDAY_FILE = BASE_PATH + "birthdates.csv" 
